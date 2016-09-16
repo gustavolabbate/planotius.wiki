@@ -11,5 +11,5 @@ After you download the code or create a local repository on you system, you just
 mvn clear install
 ```
 
-After the build run with success, you just can use Planotius as a dependency on your project. Follow to [using planotius](https://github.com/gustavolabbate/planotius/wiki/Using-Planotius)
+After the build run with success, you just can use Planotius as a dependency on your project. Follow to [using planotius](https://github.com/gustavolabbate/planotius/wiki/Using)
 
